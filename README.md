@@ -145,19 +145,7 @@ console.log(romanMirza.dailyMission());
 
 ---
 
-## 📊 GitHub Analytics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=romanhaider730&show_icons=true&theme=dark&title_color=FF9D00&icon_color=FF9D00&text_color=FFFFFF&bg_color=0D1117&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=romanhaider730&theme=dark&ring=FF9D00&fire=FF6A00&currStreakLabel=FFB347&hide_border=true"/>
-
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanhaider730&layout=compact&theme=dark&title_color=FF9D00&bg_color=0D1117&hide_border=true"/>
-
-</div>
 
 ---
 
