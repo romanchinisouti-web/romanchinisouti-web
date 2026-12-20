@@ -2,7 +2,7 @@
 
 <!-- 🔥 PREMIUM FIRE HEADER -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0D1117,45:7A2E00,75:FF6A00,100:FFD000&text=Roman%20romanchinisouti-web&fontSize=62&fontColor=FFD000&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%7C%20MERN%20%7C%20SaaS%20%7C%20Automation&descAlignY=58&descSize=18&descAlign=50"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0D1117,45:7A2E00,75:FF6A00,100:FFD000&text=Roman%20roman Mirza&fontSize=62&fontColor=FFD000&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%7C%20MERN%20%7C%20SaaS%20%7C%20Automation&descAlignY=58&descSize=18&descAlign=50"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF8C00&center=true&vCenter=true&multiline=true&width=900&height=70&lines=Building+Scalable+MERN+Applications;SaaS+%7C+CRM+%7C+AI+%7C+Automation;Turning+Ideas+Into+Production+Systems"/>
 
